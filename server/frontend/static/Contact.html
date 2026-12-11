@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Best Cars Dealership</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+
+    <style>
+        .contact-container {
+            width: 80%;
+            margin: 5% auto;
+            padding: 30px;
+        }
+
+        .contact-header {
+            background-color: darkturquoise;
+            padding: 30px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .contact-content {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            gap: 20px;
+        }
+
+        .contact-card {
+            flex: 1;
+            min-width: 220px;
+            padding: 25px;
+            text-align: center;
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .contact-card h4 {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light"
+         style="background-color: darkturquoise; height: 1in;">
+        <div class="container-fluid">
+            <h2 style="padding-right: 5%;">Dealerships</h2>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarText"
+                    aria-controls="navbarText"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" style="font-size: larger;" href="/about/">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" style="font-size: larger;"
+                           aria-current="page" href="/contact/">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="contact-container">
+
+        <div class="contact-header">
+            <h1>Contact Us</h1>
+            <p>
+                We are here to help you find your perfect car.
+                Contact our team for questions, inquiries, or assistance.
+            </p>
+        </div>
+
+        <div class="contact-content">
+
+            <div class="contact-card">
+                <h4>Our Address</h4>
+                <p>123 Main Street</p>
+                <p>Toronto, Ontario, Canada</p>
+            </div>
+
+            <div class="contact-card">
+                <h4>Phone Number</h4>
+                <p>+1 416 555 0123</p>
+                <p>Monday - Saturday</p>
+            </div>
+
+            <div class="contact-card">
+                <h4>Email Address</h4>
+                <p>info@bestcars.example</p>
+                <p>We are happy to assist you.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
