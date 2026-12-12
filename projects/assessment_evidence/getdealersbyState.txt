@@ -1,0 +1,2 @@
+GET /fetchDealers/Kansas
+[{"_id":"6b1dab03b4e26f975808fee1","id":8,"city":"Topeka","state":"Kansas","address":"288 Larry Place","zip":"66642","lat":"39.0429","long":"-95.7697","short_name":"Bytecard","full_name":"Bytecard Car Dealership","__v":0}]
